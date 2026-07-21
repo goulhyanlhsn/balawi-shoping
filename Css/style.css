@@ -84,6 +84,11 @@ button.white {
   transition: all 0.3s ease;
 }
 
+.logo {
+  width: 120px;
+  margin-right: 327px;
+}
+
 /* header section */
 #header{
 
@@ -154,6 +159,7 @@ button.white {
   width: 100%;
   display: flex;
   position: relative;
+  overflow: hidden;
 }
 
 #img-slider .slide img{
@@ -168,6 +174,11 @@ button.white {
 
 .select-none{
   user-select: none; /* no select */
+}
+
+.info {
+  margin-top: -38%;
+  padding-left: 4%;
 }
 
  .info h4{
@@ -198,6 +209,7 @@ button.white {
  align-items: center;
  justify-content: space-between;
  flex-wrap: wrap;
+ padding-top: 22%;
 
 }
 
@@ -537,6 +549,10 @@ footer .logo {
   margin-bottom: 30px;
 }
 
+.footer-logo {
+  width: 69%;
+}
+
 footer h4 {
   font-size: 14px ;
   margin-bottom: 20px;
@@ -594,11 +610,15 @@ footer .copyright {
 
   /* Header */
   #header {
-    padding: 15px 20px;
+    padding: 12px 15px;
+    justify-content: space-between;
   }
   .logo {
-    width: 100px !important;
+    width: 80px !important;
     margin-right: 0 !important;
+  }
+  nav {
+    display: none;
   }
   #navbar {
     display: none;
@@ -611,8 +631,9 @@ footer .copyright {
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    z-index: 100;
+    z-index: 9999;
     gap: 20px;
+    padding: 60px 20px;
   }
   #navbar.active {
     display: flex;
@@ -626,10 +647,11 @@ footer .copyright {
   #close {
     display: block !important;
     position: absolute;
-    top: 20px;
+    top: 15px;
     right: 20px;
     font-size: 2rem;
     color: #333;
+    z-index: 10000;
   }
   #mobile {
     display: flex;
@@ -637,7 +659,7 @@ footer .copyright {
     gap: 15px;
   }
   #mobile i {
-    font-size: 1.4rem;
+    font-size: 1.3rem;
     cursor: pointer;
   }
 
@@ -646,76 +668,100 @@ footer .copyright {
     height: 50vh;
   }
   .info {
-    margin-top: -20% !important;
-    padding-left: 4% !important;
+    margin-top: -30% !important;
+    padding-left: 2% !important;
   }
   .info h1 {
-    font-size: 1.8rem;
-    width: auto;
-    line-height: 2.2rem;
-  }
-  .info h2 {
-    font-size: 1.5rem;
+    font-size: 1.5rem !important;
+    width: auto !important;
     line-height: 2rem;
   }
+  .info h2 {
+    font-size: 1.3rem !important;
+    line-height: 1.8rem;
+  }
   .info h4 {
-    font-size: 1rem;
+    font-size: 0.9rem;
+  }
+  .info p {
+    font-size: 0.7rem;
+    margin: 8px 0;
   }
   .info button {
-    padding: 10px 40px;
+    padding: 8px 30px;
+    font-size: 12px;
   }
 
   /* Features */
   #feature {
-    padding-top: 40px !important;
+    padding-top: 20px !important;
     justify-content: center;
-    gap: 15px;
+    gap: 10px;
   }
   #feature .fe-box {
-    width: 140px;
+    width: 130px;
+    padding: 15px 8px;
+  }
+  #feature .fe-box h6 {
+    font-size: 10px;
+    padding: 6px 4px;
   }
 
   /* Section padding */
   .section-p1 {
-    padding: 30px 20px;
+    padding: 20px 15px;
   }
 
   /* Products */
   #product1 .pro-container .pro {
-    width: 45%;
-    min-width: 150px;
+    width: 46%;
+    min-width: 140px;
+    padding: 8px;
+    margin: 8px 0;
   }
 
   /* Banner */
   #banner {
-    height: 30vh;
+    height: 25vh;
   }
   #banner h2 {
-    font-size: 22px;
+    font-size: 18px;
     padding: 5px 10px;
+  }
+  #banner h4 {
+    font-size: 12px;
+  }
+  #banner button {
+    padding: 8px 20px;
+    font-size: 11px;
   }
 
   /* Small Banner */
+  #sm-banner {
+    padding: 15px;
+    gap: 10px;
+  }
   #sm-banner .banner-box {
-    min-width: 100%;
-    height: 35vh;
+    min-width: 100% !important;
+    height: 30vh;
   }
 
   /* Banner3 */
   #banner3 {
-    padding: 0 20px;
+    padding: 0 15px;
+    gap: 10px;
   }
   #banner3 .banner-box {
-    min-width: 100%;
-    height: 25vh;
+    min-width: 100% !important;
+    height: 20vh;
   }
 
   /* Newsletter */
   #newsletter {
-    padding: 30px 20px;
+    padding: 25px 15px;
     flex-direction: column;
     text-align: center;
-    gap: 20px;
+    gap: 15px;
   }
   #newsletter .form {
     width: 100%;
@@ -723,22 +769,26 @@ footer .copyright {
   }
   #newsletter input {
     border-radius: 5px;
+    margin-bottom: 10px;
+  }
+  #newsletter h4 {
+    font-size: 16px;
   }
 
   /* Footer */
   footer {
-    padding: 0 20px;
+    padding: 0 15px;
     justify-content: center;
   }
   footer .col {
     align-items: center;
     text-align: center;
     width: 100%;
+    padding: 10px 0;
   }
-  footer .follow {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
+  footer .logo {
+    width: 60% !important;
+    margin-right: 0 !important;
   }
   footer .install .row {
     display: flex;
@@ -747,22 +797,29 @@ footer .copyright {
   }
 }
 
-@media (max-width: 576px) {
+@media (max-width: 480px) {
   h1 {
-    font-size: 2rem;
-    width: auto;
-    line-height: 2.5rem;
+    font-size: 1.8rem;
+    width: auto !important;
+    line-height: 2.2rem;
   }
   h2 {
-    font-size: 1.8rem;
+    font-size: 1.5rem;
+    line-height: 2rem;
   }
   #product1 .pro-container .pro {
     width: 100%;
   }
   .info h1 {
-    font-size: 1.4rem;
+    font-size: 1.2rem !important;
+  }
+  .info h2 {
+    font-size: 1rem !important;
   }
   #banner h2 {
-    font-size: 18px;
+    font-size: 15px;
+  }
+  #sm-banner .banner-box h2 {
+    font-size: 20px;
   }
 }
